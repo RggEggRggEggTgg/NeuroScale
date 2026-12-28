@@ -1,0 +1,13 @@
+{
+ "schemaVersion": 1,
+ "id": "neuroscale",
+ "version": "${version}",
+ "name": "NeuroScale",
+ "description": "Experimental hybrid temporal upscaling research. Rendering integration is not enabled in this foundation build.",
+ "authors": ["RggEggRggEggTgg"],
+ "contact": { "sources": "https://github.com/RggEggRggEggTgg/NeuroScale" },
+ "license": "MIT",
+ "environment": "client",
+ "entrypoints": { "client": ["dev.neuroscale.client.NeuroScaleClient"] },
+ "depends": { "fabricloader": ">=0.15.0", "minecraft": "1.20.1", "java": ">=17", "fabric-api": "*" }
+}
